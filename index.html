@@ -1,0 +1,677 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kadi | Joggers, jorts and tees</title>
+<meta name="claude:search" content="Online storefront for Kadi, a clothing brand, with a Style button that switches the site between six looks: clean, noir, gothic, washi, earth and night. It shows joggers, jorts, jean jorts, plain tees and body hug tees in ten colors each with search, sizes, prices and WhatsApp ordering, plus a section for a Kadi and Giran collaboration.">
+<meta name="description" content="Kadi clothing: joggers, jorts, jean jorts, plain tees and body hug tees in black, grey, brown, white, pink and more.">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=UnifrakturMaguntia&family=Shippori+Mincho+B1:wght@800&family=Space+Grotesk:wght@400;500;600;700&family=Rubik+Distressed&family=DM+Serif+Display&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<script>try{var __t=localStorage.getItem("kadiStyle");if(__t)document.documentElement.setAttribute("data-theme",__t)}catch(e){}</script>
+<style>
+:root{
+  --bg:#ffffff; --fg:#000000; --text2:rgba(0,0,0,.75); --grey:#828282; --link:#454545;
+  --panel:#F7F7F7; --art:#F7F7F7; --btn2:#EDEDED; --btn2h:#E0E0E0; --line:#E3E3E3; --field:#CFCFCF;
+  --accent:#B3262E; --status:#B3262E; --focus:#B3262E;
+  --btn-bg:#000000; --btn-fg:#ffffff; --btn-h:#2B2B2B; --btn-bd:0; --btn-shadow:0 1px 2px rgba(0,0,0,.05);
+  --radius:8px;
+  --font:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --head:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --hw:600; --h1w:700; --htrack:-.02em; --htf:none; --hscale:1;
+  --hero-bg:#111111; --hero-fg:#F3EEE3;
+  --gutter:clamp(20px,5.6vw,80px); --maxw:1280px;
+}
+/* Style: Noir */
+[data-theme="noir"]{
+  --bg:#0D0D0D; --fg:#F3EEE3; --text2:rgba(243,238,227,.82); --grey:#A9A59B; --link:#CFC9BB;
+  --panel:#1A1A1A; --art:#E7E2D6; --btn2:#262626; --btn2h:#333333; --line:#2C2C2C; --field:#4A4A4A;
+  --status:#FF7A82; --focus:#F3EEE3; --btn-bg:#F3EEE3; --btn-fg:#111111; --btn-h:#FFFFFF; --hero-bg:#171717;
+}
+/* Style: Gothic */
+[data-theme="gothic"]{
+  --bg:#0F0F0F; --fg:#F3EEE3; --text2:rgba(243,238,227,.82); --grey:#A9A59B; --link:#CFC9BB;
+  --panel:#1A1A1A; --art:#E7E2D6; --btn2:#262626; --btn2h:#333333; --line:#3A2224; --field:#5A3A3D;
+  --status:#FF7A82; --focus:#F3EEE3; --btn-bg:#B3262E; --btn-fg:#F3EEE3; --btn-h:#8E1D24; --radius:2px;
+  --head:'UnifrakturMaguntia','Old English Text MT',serif; --hw:400; --h1w:400; --htrack:0; --hscale:1.12; --hero-bg:#171717;
+}
+/* Style: Washi (Japanese paper) */
+[data-theme="washi"]{
+  --bg:#F4EFE6; --fg:#1B1B1B; --text2:rgba(27,27,27,.8); --grey:#6F675A; --link:#4A443A;
+  --panel:#EAE3D5; --art:#EAE3D5; --btn2:#E2D9C8; --btn2h:#D8CEBB; --line:#D8CFBE; --field:#BDB29D;
+  --btn-bg:#1B1B1B; --btn-fg:#F4EFE6; --btn-h:#3A3A3A; --radius:2px;
+  --font:'Zen Kaku Gothic New','Inter',system-ui,sans-serif; --head:'Shippori Mincho B1','Hiragino Mincho ProN','Yu Mincho',serif; --hw:800; --h1w:800; --htrack:0; --hero-bg:#1B1B1B;
+}
+/* Style: Earth */
+[data-theme="earth"]{
+  --bg:#F3EBDD; --fg:#2D2118; --text2:rgba(45,33,24,.82); --grey:#6B5A4A; --link:#4A3B2E;
+  --panel:#E8DCC6; --art:#E8DCC6; --btn2:#E2D3B8; --btn2h:#D8C7A8; --line:#D9CBB0; --field:#B9A583;
+  --accent:#8A4B2A; --status:#8A2F2F; --focus:#2D2118; --btn-bg:#2D2118; --btn-fg:#F3EBDD; --btn-h:#4A3A2D; --radius:6px;
+  --head:'DM Serif Display','Playfair Display',Georgia,serif; --hw:400; --h1w:400; --htrack:0; --hscale:1.06;
+  --hero-bg:#2D2118; --hero-fg:#F3EBDD;
+}
+/* Style: Night */
+[data-theme="night"]{
+  --bg:#0A0F1F; --fg:#EAF0FF; --text2:rgba(234,240,255,.82); --grey:#9AA6C4; --link:#C7D1EC;
+  --panel:#121A33; --art:#E8ECF7; --btn2:#1B2547; --btn2h:#26325C; --line:#222C4D; --field:#3A4673;
+  --accent:#5CE1E6; --status:#FF8A91; --focus:#5CE1E6; --btn-bg:#5CE1E6; --btn-fg:#06121F; --btn-h:#8CEEF2; --radius:12px;
+  --font:'Space Grotesk','Inter',system-ui,sans-serif; --head:'Space Grotesk','Inter',system-ui,sans-serif; --hw:600; --h1w:700; --htrack:-.02em;
+  --hero-bg:#121A33; --hero-fg:#EAF0FF;
+}
+
+*{box-sizing:border-box}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{transition:none !important}}
+body{margin:0;font-family:var(--font);font-size:16px;line-height:1.5;color:var(--fg);background:var(--bg);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.container{max-width:calc(var(--maxw) + 2 * var(--gutter));margin:0 auto;padding:0 var(--gutter)}
+h1,h2,h3,h4,p{margin-top:0}
+h1,h2,h3{font-family:var(--head);text-transform:var(--htf)}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border:var(--btn-bd);border-radius:var(--radius);font:500 17px var(--font);text-decoration:none;cursor:pointer;box-shadow:var(--btn-shadow)}
+.btn-dark{background:var(--btn-bg);color:var(--btn-fg)}
+.btn-dark:hover{background:var(--btn-h)}
+.btn-light{background:var(--btn2);color:var(--fg);border-color:var(--fg)}
+.btn-light:hover{background:var(--btn2h)}
+
+/* Navigation */
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px 24px;flex-wrap:wrap;padding:28px 0}
+.site{font-family:'UnifrakturMaguntia',serif;font-size:38px;line-height:1;text-decoration:none}
+.nav-items{display:flex;align-items:center;flex-wrap:wrap;gap:8px 32px}
+.nav-items a.pg{font-weight:500;text-decoration:none;padding:10px 0}
+.nav-items a.pg:hover{text-decoration:underline;text-underline-offset:6px}
+.nav-items .btn{min-height:44px;padding:0 20px;font-size:16px}
+
+/* Hero */
+.hero{padding-top:40px}
+.hero h1{margin:0 0 24px;font-size:calc(clamp(40px,6vw,64px) * var(--hscale));line-height:1.1;font-weight:var(--h1w);letter-spacing:var(--htrack);max-width:18ch}
+.hero .sub{margin:0 0 40px;max-width:60ch;font-size:clamp(18px,2vw,24px);line-height:1.5;color:var(--text2)}
+.btns{display:flex;flex-wrap:wrap;gap:16px}
+.hero-img{margin-top:64px;border-radius:var(--radius);background:var(--hero-bg);color:var(--hero-fg);border:1px solid var(--line);min-height:300px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;overflow:hidden}
+@media (min-width:700px){.hero-img{aspect-ratio:2/1}}
+.hp-word{font-family:'UnifrakturMaguntia','Old English Text MT',serif;font-size:clamp(90px,16vw,220px);line-height:1.05}
+.hp-rule{display:flex;align-items:center;gap:16px;margin:4px 0 14px}
+.hp-rule i{display:block;width:clamp(60px,10vw,150px);height:2px;background:#B3262E}
+.hp-rule b{display:block;width:10px;height:10px;background:#B3262E;transform:rotate(45deg)}
+.hp-kana{font-family:'Shippori Mincho B1','Hiragino Mincho ProN','Yu Mincho',serif;font-weight:800;font-size:clamp(24px,4vw,48px);letter-spacing:.4em;padding-left:.4em}
+
+/* Sections */
+.section{padding-top:clamp(64px,9vw,128px)}
+.section h2{margin:0;font-size:calc(clamp(30px,4vw,48px) * var(--hscale));line-height:1.2;font-weight:var(--hw);letter-spacing:var(--htrack)}
+.lead{margin:16px 0 0;max-width:60ch;font-size:clamp(17px,1.6vw,20px);color:var(--grey);font-weight:500}
+
+/* Search */
+.search{margin:32px 0 0}
+.search label{display:block;margin-bottom:8px;font-weight:500}
+.sbox{display:flex;align-items:center;gap:10px;max-width:560px;min-height:52px;padding:0 6px 0 16px;border:1px solid var(--field);border-radius:var(--radius);background:var(--bg)}
+.sbox:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+.sbox input{flex:1;min-width:0;border:0;outline:0;background:transparent;color:var(--fg);font:400 17px var(--font);min-height:44px}
+.sbox input::placeholder{color:var(--grey)}
+.clear{flex:none;width:44px;height:44px;border:0;border-radius:calc(var(--radius) * .75);background:transparent;color:var(--fg);font-size:24px;line-height:1;cursor:pointer}
+.clear:hover{background:var(--btn2)}
+.clear[hidden]{display:none}
+.count{margin:8px 0 0;min-height:1.4em;font-size:15px;color:var(--grey)}
+.filters{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0 0}
+.chip{min-height:44px;padding:0 18px;border:var(--btn-bd);border-radius:var(--radius);background:var(--btn2);color:var(--fg);font:500 16px var(--font);cursor:pointer;border-color:var(--fg)}
+.chip:hover{background:var(--btn2h)}
+.chip[aria-pressed="true"]{background:var(--btn-bg);color:var(--btn-fg)}
+.empty{margin:32px 0 0;font-size:18px;color:var(--grey)}
+.empty[hidden]{display:none}
+
+/* Product groups and cards */
+.group{margin-top:64px}
+.group[hidden]{display:none}
+.ghead{margin-bottom:28px}
+.ghead h3{margin:0 0 4px;font-size:calc(clamp(24px,2.6vw,32px) * var(--hscale));line-height:1.2;font-weight:var(--hw);letter-spacing:var(--htrack)}
+.ghead p{margin:0;color:var(--grey);font-size:18px;font-weight:500}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:40px 28px}
+.tile{display:flex;flex-direction:column;gap:20px}
+.tile[hidden]{display:none}
+.art{background:var(--art);border-radius:var(--radius);padding:20px 20px 4px;border:1px solid var(--line)}
+.art svg{display:block;width:100%;height:auto}
+.tcopy{display:flex;flex-direction:column;gap:4px}
+.cname{display:flex;align-items:center;gap:10px;margin:0;font-size:22px;font-weight:500;line-height:1.4}
+.cdot{flex:none;width:16px;height:16px;border-radius:50%;border:1px solid rgba(128,128,128,.7)}
+.pname{margin:0;font-size:18px;font-weight:500;color:var(--grey)}
+.price{margin:0;font-size:18px;font-weight:500}
+.price.unset{color:var(--grey)}
+.tctl{display:flex;flex-direction:column;gap:10px;margin-top:4px}
+.size{width:100%;min-height:48px;padding:0 12px;border:1px solid var(--field);border-radius:var(--radius);background:var(--bg);color:var(--fg);font:400 16px var(--font)}
+.order{width:100%}
+.status{min-height:1.3em;margin:0;font-size:14.5px;color:var(--status);font-weight:600}
+
+/* Feature row */
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,96px);align-items:center}
+@media (max-width:860px){.feature{grid-template-columns:1fr}}
+.steps{margin:40px 0 0;padding:0;list-style:none;display:grid;gap:28px}
+.steps strong{display:block;font-size:20px;font-weight:500;line-height:1.4}
+.steps span{display:block;margin-top:4px;color:var(--grey);font-size:17px;font-weight:500}
+.feature .btns{margin-top:40px}
+.duo{background:var(--art);border:1px solid var(--line);border-radius:var(--radius);display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:clamp(16px,3vw,40px);align-items:center}
+.duo svg{display:block;width:100%;height:auto}
+
+/* CTA band */
+.cta{margin-top:clamp(64px,9vw,128px);background:var(--panel);padding:clamp(40px,6vw,80px) 0;border-block:1px solid var(--line)}
+.cta .container{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:28px}
+.cta h2{margin:0;font-size:calc(clamp(30px,4vw,48px) * var(--hscale));line-height:1.2;font-weight:var(--hw);letter-spacing:var(--htrack)}
+
+/* Footer */
+.foot{border-top:1px solid var(--line);padding:48px 0 40px}
+.foot .container{display:flex;flex-wrap:wrap;justify-content:space-between;gap:40px}
+.foot .site{display:inline-block;font-size:34px}
+.icons{display:flex;gap:8px;margin-top:28px;color:var(--link)}
+.icons a{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:calc(var(--radius) * .75)}
+.icons a:hover{background:var(--btn2)}
+.cols{display:flex;flex-wrap:wrap;gap:40px clamp(32px,6vw,80px)}
+.cols h4{margin:0 0 20px;font-size:16px;font-weight:500}
+.cols ul{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.cols a{color:var(--link);font-weight:500;text-decoration:none;font-size:16px}
+.cols a:hover{text-decoration:underline;text-underline-offset:4px;color:var(--fg)}
+.small{margin:40px 0 0;font-size:14px;color:var(--grey)}
+
+/* Collab */
+.cimg{border-radius:var(--radius);background:var(--hero-bg);color:var(--hero-fg);border:1px solid var(--line);min-height:320px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:32px;text-align:center}
+.cimg .row{display:flex;flex-wrap:nowrap;justify-content:center;align-items:center;gap:6px 14px}
+@media (max-width:420px){.cimg .row{flex-wrap:wrap}}
+.cimg .a{font-family:'UnifrakturMaguntia','Old English Text MT',serif;font-size:clamp(40px,5.4vw,76px);line-height:1.1}
+.cimg .x{font-family:'Inter',system-ui,sans-serif;font-weight:500;font-size:clamp(24px,3vw,40px);color:#D0343C}
+.cimg .b{font-family:'Rubik Distressed',Impact,sans-serif;font-size:clamp(32px,4.4vw,58px);color:#D0343C;letter-spacing:2px;line-height:1.1}
+.cimg .t{font:500 14px 'Inter',system-ui,sans-serif;letter-spacing:.35em;opacity:.85}
+
+/* Style picker */
+.sp{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:50;display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.sp-btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 18px;border:var(--btn-bd);border-radius:999px;background:var(--btn-bg);color:var(--btn-fg);font:500 16px var(--font);cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,.25)}
+.sp-btn:hover{background:var(--btn-h)}
+.sp-panel{width:min(340px,calc(100vw - 32px));max-height:min(70vh,560px);overflow:auto;padding:12px;border:1px solid var(--line);border-radius:var(--radius);background:var(--bg);color:var(--fg);box-shadow:0 8px 32px rgba(0,0,0,.3)}
+.sp-panel[hidden]{display:none}
+.sp-panel h2{margin:4px 6px 10px;font:600 16px var(--font);text-transform:none;letter-spacing:0}
+.sp-list{display:grid;gap:6px}
+.sp-opt{display:flex;align-items:center;gap:12px;width:100%;min-height:52px;padding:6px 10px;border:1.5px solid transparent;border-radius:calc(var(--radius) * .75);background:transparent;color:var(--fg);font:500 16px var(--font);text-align:left;cursor:pointer}
+.sp-opt:hover{background:var(--btn2)}
+.sp-opt[aria-pressed="true"]{border-color:var(--fg)}
+.sp-sw{flex:none;display:flex;width:44px;height:30px;border-radius:6px;overflow:hidden;border:1px solid rgba(128,128,128,.6)}
+.sp-sw i{flex:1}
+.sp-opt small{display:block;color:var(--grey);font-size:13.5px;font-weight:400;line-height:1.3}
+
+/* Intro animation */
+.intro{position:fixed;inset:0;z-index:100;background:#111111;color:#F3EEE3;display:flex;align-items:center;justify-content:center;transition:transform .9s cubic-bezier(.76,0,.24,1);cursor:pointer}
+.intro.out{transform:translateY(-100%)}
+.intro-in{display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 16px}
+.intro-word{display:flex;font-family:'UnifrakturMaguntia','Old English Text MT',serif;font-size:clamp(96px,22vw,260px);line-height:1.05;overflow:hidden;padding:0 .05em .4em;margin-bottom:-.4em}
+.intro-word span{display:inline-block;transform:translateY(120%);opacity:0;animation:rise .85s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--i) * .1s)}
+@keyframes rise{to{transform:none;opacity:1}}
+.intro-rule{display:flex;align-items:center;gap:16px;margin:4px 0 14px;opacity:0;animation:fade .5s ease forwards 1.2s}
+.intro-rule i{display:block;width:clamp(60px,12vw,170px);height:2px;background:#B3262E;transform:scaleX(0);animation:draw .6s ease forwards 1.25s}
+.intro-rule i:first-child{transform-origin:right center}
+.intro-rule i:last-child{transform-origin:left center}
+.intro-rule b{display:block;width:10px;height:10px;background:#B3262E;transform:rotate(45deg)}
+@keyframes draw{to{transform:scaleX(1)}}
+@keyframes fade{to{opacity:1}}
+.intro-kana{font-family:'Shippori Mincho B1','Hiragino Mincho ProN','Yu Mincho',serif;font-weight:800;font-size:clamp(26px,5vw,52px);letter-spacing:.4em;padding-left:.4em;opacity:0;animation:fade .7s ease forwards 1.6s}
+.intro-skip{margin-top:36px;min-height:44px;padding:0 20px;border:1.5px solid rgba(243,238,227,.6);border-radius:8px;background:transparent;color:#F3EEE3;font:400 16px 'Inter',system-ui,sans-serif;cursor:pointer;opacity:0;animation:fade .5s ease forwards .8s}
+.intro-skip:hover{background:#F3EEE3;color:#111}
+.intro :focus-visible{outline-color:#F3EEE3}
+html.lock{overflow:hidden}
+@media (prefers-reduced-motion: reduce){.intro{display:none}}
+
+/* Garment art */
+.g{fill:var(--garment);stroke:rgba(0,0,0,.3);stroke-width:2}
+.sh{fill:url(#shade);stroke:none}
+.ln{fill:none;stroke:#000;stroke-opacity:.28;stroke-width:2;stroke-linecap:round}
+.cord{fill:none;stroke:var(--ink-on);stroke-width:4;stroke-linecap:round}
+.st{fill:none;stroke:var(--ink-on);stroke-opacity:.55;stroke-width:2;stroke-dasharray:5 4}
+.mark{font-family:'UnifrakturMaguntia',serif;fill:var(--ink-on)}
+.dot{fill:var(--ink-on);fill-opacity:.7}
+</style>
+<noscript><style>.intro{display:none}</style></noscript>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="shade" gradientUnits="userSpaceOnUse" x1="30" y1="0" x2="270" y2="0">
+      <stop offset="0" stop-color="#000" stop-opacity=".26"/>
+      <stop offset=".24" stop-color="#000" stop-opacity=".02"/>
+      <stop offset=".5" stop-color="#000" stop-opacity=".26"/>
+      <stop offset=".76" stop-color="#000" stop-opacity=".02"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".26"/>
+    </linearGradient>
+  </defs>
+</svg>
+
+<div class="intro" id="intro" role="presentation">
+  <div class="intro-in">
+    <div class="intro-word" id="introWord" aria-label="Kadi"></div>
+    <div class="intro-rule" aria-hidden="true"><i></i><b></b><i></i></div>
+    <div class="intro-kana" lang="ja" aria-hidden="true">カディ</div>
+    <button type="button" class="intro-skip" id="introSkip">Skip intro</button>
+  </div>
+</div>
+
+<header class="container" id="top">
+  <div class="nav">
+    <a class="site" href="#top" aria-label="Kadi home">Kadi</a>
+    <nav class="nav-items" aria-label="Main">
+      <a class="pg" href="#shop">Shop</a>
+      <a class="pg" href="#collab">Collab</a>
+      <a class="pg" href="#how">How to order</a>
+      <a class="pg" href="#contact">Contact</a>
+      <button type="button" class="btn btn-dark" id="navSearch">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>Search
+      </button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="container hero" aria-labelledby="hero-title">
+    <h1 id="hero-title">Joggers, jorts and tees.</h1>
+    <p class="sub">Five styles in black, grey, brown, white, pink and more. Pick your color and size, then order on WhatsApp.</p>
+    <div class="btns">
+      <a class="btn btn-dark" href="#shop">Shop the range</a>
+      <a class="btn btn-light" href="#how">How to order</a>
+    </div>
+    <div class="hero-img" role="img" aria-label="Kadi logo">
+      <div class="hp-word" aria-hidden="true">Kadi</div>
+      <div class="hp-rule" aria-hidden="true"><i></i><b></b><i></i></div>
+      <div class="hp-kana" lang="ja" aria-hidden="true">カディ</div>
+    </div>
+  </section>
+
+  <section class="container section" id="shop" aria-labelledby="shop-title">
+    <h2 id="shop-title">The range</h2>
+    <p class="lead">Every piece comes in sizes S to XXL, and each color is shown on its own. Pick a size on the one you like, then order on WhatsApp.</p>
+    <div class="search" role="search">
+      <label for="q">Search the range</label>
+      <div class="sbox">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+        <input id="q" type="search" placeholder="Try “black joggers” or “pink tee”" autocomplete="off" enterkeyhint="search">
+        <button type="button" class="clear" id="clearQ" aria-label="Clear search" hidden>&times;</button>
+      </div>
+      <p class="count" id="count" role="status" aria-live="polite"></p>
+    </div>
+    <div class="filters" id="filters" role="group" aria-label="Filter by type"></div>
+    <div id="groups"></div>
+    <p class="empty" id="empty" hidden>No items match your search. Try a color like black or an item like joggers.</p>
+  </section>
+
+  <section class="container section" id="collab" aria-labelledby="collab-title">
+    <div class="feature">
+      <div>
+        <h2 id="collab-title">Kadi × Giran</h2>
+        <p class="lead">A collaboration with Giran. The pieces and details will be added here when the drop is ready.</p>
+        <div class="btns" style="margin-top:32px">
+          <a class="btn btn-dark" id="collabWa" href="#contact">Ask about the collab</a>
+          <a class="btn btn-light" id="collabTt" href="#contact">Follow for updates</a>
+        </div>
+      </div>
+      <div class="cimg" role="img" aria-label="Kadi and Giran collaboration logo">
+        <div class="row" aria-hidden="true"><span class="a">Kadi</span><span class="x">×</span><span class="b">GIRAN</span></div>
+        <div class="t" aria-hidden="true">A COLLABORATION</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="container section" id="how" aria-labelledby="how-title">
+    <div class="feature">
+      <div>
+        <h2 id="how-title">How to order</h2>
+        <ol class="steps">
+          <li><strong>Pick your piece</strong><span>Find the color you want, then choose a size on that item.</span></li>
+          <li><strong>Send your order</strong><span>Tap Order on WhatsApp. Your choices are filled into the message for you.</span></li>
+          <li><strong>Confirm and pay</strong><span>We confirm the price and delivery with you, then send it out.</span></li>
+        </ol>
+        <div class="btns">
+          <a class="btn btn-dark" href="#shop">Start shopping</a>
+          <a class="btn btn-light" href="#contact">Contact us</a>
+        </div>
+      </div>
+      <div class="duo" id="duo" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <section class="cta" aria-labelledby="cta-title">
+    <div class="container">
+      <h2 id="cta-title">Ready to order?</h2>
+      <div class="btns">
+        <a class="btn btn-dark" href="#shop">Shop the range</a>
+        <a class="btn btn-light" id="ctaWa" href="#contact">Message us on WhatsApp</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot" id="contact">
+  <div class="container">
+    <div>
+      <a class="site" href="#top" aria-label="Kadi home">Kadi</a>
+      <div class="icons" id="icons"></div>
+    </div>
+    <div class="cols" id="cols"></div>
+  </div>
+  <div class="container"><p class="small" id="year-line"></p></div>
+</footer>
+
+<div class="sp" id="sp">
+  <div class="sp-panel" id="spPanel" hidden>
+    <h2 id="spTitle">Website style</h2>
+    <div class="sp-list" id="spList" role="group" aria-labelledby="spTitle"></div>
+  </div>
+  <button type="button" class="sp-btn" id="spBtn" aria-expanded="false" aria-controls="spPanel">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.2 0 2-.8 2-1.8 0-1.4-1.2-1.6-1.2-2.7 0-1 .8-1.5 1.8-1.5H17a4 4 0 0 0 4-4c0-4.4-4-8-9-8z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10.5" cy="7" r="1"/><circle cx="15" cy="7.5" r="1"/></svg>Style
+  </button>
+</div>
+
+<script>
+/* ============ EDIT THIS PART ============ */
+const CONFIG = {
+  brand: "Kadi",
+  currency: "₦",
+  whatsapp: "2349122800363",     // international format, no + or spaces, e.g. 2348012345678
+  phoneDisplay: "0912 280 0363", // main phone number, as it appears on the page
+  morePhones: ["0904 849 3771", "0916 757 1369", "0907 312 7264"], // extra numbers, shown under the main one
+  tiktok: "yourhandle"           // your TikTok handle, without the @
+};
+
+const SIZES = ["S", "M", "L", "XL", "XXL"];
+
+const COLORS = [
+  { name: "Black",    hex: "#1B1B1B", ink: "#F3EEE3" },
+  { name: "Grey",     hex: "#8C9096", ink: "#111111" },
+  { name: "Brown",    hex: "#6A4630", ink: "#F3EEE3" },
+  { name: "White",    hex: "#F6F4EF", ink: "#111111" },
+  { name: "Pink",     hex: "#E9A3B6", ink: "#111111" },
+  { name: "Navy",     hex: "#1F2A44", ink: "#F3EEE3" },
+  { name: "Olive",    hex: "#5F6035", ink: "#F3EEE3" },
+  { name: "Beige",    hex: "#D8C6A5", ink: "#111111" },
+  { name: "Red",      hex: "#B3262E", ink: "#F3EEE3" },
+  { name: "Sky blue", hex: "#8EB8DB", ink: "#111111" }
+];
+
+/* price: one number for every color (for example 25000), or null for an empty tag.
+   prices: optional, to give one color its own price, for example { "White": 27000 } */
+const PRODUCTS = [
+  { id: "joggers", keys: "jogger sweatpants trousers pants",   cat: "Joggers",       name: "Joggers",       blurb: "Relaxed joggers with a drawstring waist and ribbed cuffs.", price: null, prices: {}, art: "joggers" },
+  { id: "jorts", keys: "jort shorts",     cat: "Jorts",         name: "Jorts",         blurb: "Knee-length jorts with an easy fit.",                       price: null, prices: {}, art: "jorts" },
+  { id: "jeanjorts", keys: "jean jort denim shorts", cat: "Jean jorts",    name: "Jean jorts",    blurb: "Denim-style jorts with a cuffed hem.",                      price: null, prices: {}, art: "jeanjorts" },
+  { id: "plaintee", keys: "tees t-shirt tshirt shirt top",  cat: "Plain tees",    name: "Plain tee",     blurb: "A classic crew-neck tee with a straight fit.",              price: null, prices: {}, art: "tee" },
+  { id: "hugtee", keys: "tees fitted slim t-shirt tshirt shirt top",    cat: "Body hug tees", name: "Body hug tee",  blurb: "A fitted tee that follows the shape of your body.",         price: null, prices: {}, art: "hugtee" }
+];
+/* ========================================= */
+
+const ART = {
+  joggers: `<svg viewBox="0 0 300 360" role="img" aria-label="Joggers"><g transform="translate(42,0) scale(.72)">
+    <path class="g" d="M52 58 L150 58 L150 196 C146 280 136 370 130 446 L70 446 C66 370 56 250 52 58 Z M248 58 L150 58 L150 196 C154 280 164 370 170 446 L230 446 C234 370 244 250 248 58 Z"/>
+    <path class="sh" d="M52 58 L150 58 L150 196 C146 280 136 370 130 446 L70 446 C66 370 56 250 52 58 Z M248 58 L150 58 L150 196 C154 280 164 370 170 446 L230 446 C234 370 244 250 248 58 Z"/>
+    <path class="ln" d="M150 62 L150 196 M54 68 C74 72 94 104 98 156 M246 68 C226 72 206 104 202 156"/>
+    <rect class="g" x="50" y="18" width="200" height="46" rx="9"/>
+    <rect class="sh" x="50" y="18" width="200" height="46" rx="9"/>
+    <path class="cord" d="M136 46 C128 80 122 96 126 122 M164 46 C172 80 178 96 174 122"/>
+    <rect class="g" x="68" y="446" width="64" height="44" rx="5"/><rect class="g" x="168" y="446" width="64" height="44" rx="5"/>
+    <path class="ln" d="M78 452V488 M88 452V488 M98 452V488 M108 452V488 M118 452V488 M178 452V488 M188 452V488 M198 452V488 M208 452V488 M218 452V488"/>
+    <text class="mark" x="100" y="250" text-anchor="middle" font-size="40">Kadi</text>
+  </g></svg>`,
+  jorts: `<svg viewBox="0 0 300 360" role="img" aria-label="Jorts">
+    <path class="g" d="M48 56 L150 56 L150 170 L140 310 L34 310 Z M150 56 L252 56 L266 310 L160 310 L150 170 Z"/>
+    <path class="sh" d="M48 56 L150 56 L150 170 L140 310 L34 310 Z M150 56 L252 56 L266 310 L160 310 L150 170 Z"/>
+    <rect class="g" x="48" y="20" width="204" height="38" rx="4"/>
+    <circle class="dot" cx="150" cy="39" r="7"/>
+    <path class="st" d="M150 58 L150 170 M58 70 Q96 78 104 118 M242 70 Q204 78 196 118 M36 296 L141 296 M159 296 L264 296"/>
+    <text class="mark" x="88" y="268" text-anchor="middle" font-size="30">Kadi</text>
+  </svg>`,
+  jeanjorts: `<svg viewBox="0 0 300 360" role="img" aria-label="Jean jorts">
+    <path class="g" d="M48 56 L150 56 L150 170 L140 310 L34 310 Z M150 56 L252 56 L266 310 L160 310 L150 170 Z"/>
+    <path class="sh" d="M48 56 L150 56 L150 170 L140 310 L34 310 Z M150 56 L252 56 L266 310 L160 310 L150 170 Z"/>
+    <rect class="g" x="48" y="20" width="204" height="38" rx="4"/>
+    <rect class="g" x="72" y="14" width="9" height="30" rx="2"/><rect class="g" x="145" y="14" width="9" height="30" rx="2"/><rect class="g" x="219" y="14" width="9" height="30" rx="2"/>
+    <circle class="dot" cx="150" cy="40" r="7"/>
+    <path class="st" d="M150 58 L150 150 Q150 168 134 164 M58 70 Q96 78 104 118 M242 70 Q204 78 196 118 M70 92 Q84 96 90 110 M230 92 Q216 96 210 110 M36 280 L141 280 M159 280 L264 280 M36 296 L141 296 M159 296 L264 296"/>
+    <circle class="dot" cx="104" cy="118" r="3.5"/><circle class="dot" cx="196" cy="118" r="3.5"/>
+    <text class="mark" x="88" y="248" text-anchor="middle" font-size="26">Kadi</text>
+  </svg>`,
+  tee: `<svg viewBox="0 0 300 360" role="img" aria-label="Plain tee"><g transform="translate(0,12)">
+    <path class="g" d="M95 20 Q150 58 205 20 L270 55 L250 112 L215 96 L215 322 L85 322 L85 96 L50 112 L30 55 Z"/>
+    <path class="sh" d="M95 20 Q150 58 205 20 L270 55 L250 112 L215 96 L215 322 L85 322 L85 96 L50 112 L30 55 Z"/>
+    <path class="g" d="M95 20 Q150 58 205 20" style="stroke-width:9;stroke-linecap:round;fill:none;stroke:var(--garment)"/>
+    <path class="ln" d="M85 96 Q92 80 100 66 M215 96 Q208 80 200 66"/>
+    <path class="st" d="M85 306 L215 306"/>
+    <text class="mark" x="180" y="118" text-anchor="middle" font-size="26">Kadi</text>
+  </g></svg>`,
+  hugtee: `<svg viewBox="0 0 300 360" role="img" aria-label="Body hug tee"><g transform="translate(0,22)">
+    <path class="g" d="M98 24 Q150 60 202 24 L254 54 L242 104 L214 94 C206 150 206 190 214 232 L214 300 L86 300 L86 232 C94 190 94 150 86 94 L58 104 L46 54 Z"/>
+    <path class="sh" d="M98 24 Q150 60 202 24 L254 54 L242 104 L214 94 C206 150 206 190 214 232 L214 300 L86 300 L86 232 C94 190 94 150 86 94 L58 104 L46 54 Z"/>
+    <path class="g" d="M98 24 Q150 60 202 24" style="stroke-width:9;stroke-linecap:round;fill:none;stroke:var(--garment)"/>
+    <path class="ln" d="M86 94 Q92 78 100 66 M214 94 Q208 78 200 66"/>
+    <path class="st" d="M86 286 L214 286"/>
+    <text class="mark" x="178" y="122" text-anchor="middle" font-size="24">Kadi</text>
+  </g></svg>`
+};
+
+
+const groups = document.getElementById("groups");
+const filters = document.getElementById("filters");
+
+function priceFor(p, c) {
+  if (p.prices && p.prices[c.name] !== undefined) return p.prices[c.name];
+  return p.price;
+}
+function hasPrice(v) { return v !== null && v !== undefined && v !== ""; }
+function priceLabel(v) { return CONFIG.currency + Number(v).toLocaleString("en-NG"); }
+
+function tileMarkup(p, c) {
+  const v = priceFor(p, c);
+  const price = hasPrice(v)
+    ? `<p class="price">${priceLabel(v)}</p>`
+    : `<p class="price unset" aria-label="Price not set yet">${CONFIG.currency} &mdash;</p>`;
+  const sizes = SIZES.map(s => `<option value="${s}">${s}</option>`).join("");
+  const key = `${p.id}-${c.name.replace(/\s+/g, "").toLowerCase()}`;
+  return `
+  <article class="tile" data-product="${p.id}" data-color="${c.name}" data-text="${(p.name + ' ' + p.cat + ' ' + c.name + ' ' + (p.keys || '')).toLowerCase()}">
+    <div class="art" style="--garment:${c.hex};--ink-on:${c.ink}">
+      ${ART[p.art].replace(/aria-label="[^"]*"/, `aria-label="${p.name} in ${c.name}"`)}
+    </div>
+    <div class="tcopy">
+      <p class="cname"><span class="cdot" style="background:${c.hex}"></span>${c.name}</p>
+      <p class="pname">${p.name}</p>
+      ${price}
+    </div>
+    <div class="tctl">
+      <select class="size" id="${key}" aria-label="Size for ${p.name} in ${c.name}">
+        <option value="">Choose size</option>${sizes}
+      </select>
+      <button type="button" class="btn btn-dark order">Order on WhatsApp</button>
+      <p class="status" role="status" aria-live="polite"></p>
+    </div>
+  </article>`;
+}
+
+function groupMarkup(p) {
+  return `
+  <section class="group" id="g-${p.id}" data-id="${p.id}" aria-labelledby="h-${p.id}">
+    <div class="ghead"><h3 id="h-${p.id}">${p.name}</h3><p>${p.blurb} ${COLORS.length} colors, sizes ${SIZES[0]} to ${SIZES[SIZES.length - 1]}.</p></div>
+    <div class="grid">${COLORS.map(c => tileMarkup(p, c)).join("")}</div>
+  </section>`;
+}
+
+groups.innerHTML = PRODUCTS.map(groupMarkup).join("");
+
+/* Duo illustration in the How to order section */
+document.getElementById("duo").innerHTML =
+  `<div style="--garment:#1B1B1B;--ink-on:#F3EEE3">${ART.joggers}</div><div style="--garment:#E9A3B6;--ink-on:#111111">${ART.hugtee}</div>`;
+
+/* Filter chips and search */
+const cats = ["All", ...PRODUCTS.map(p => p.cat)];
+filters.innerHTML = cats.map((c, i) =>
+  `<button type="button" class="chip" data-cat="${c}" aria-pressed="${i === 0}">${c}</button>`
+).join("");
+
+const q = document.getElementById("q");
+const clearBtn = document.getElementById("clearQ");
+const count = document.getElementById("count");
+const empty = document.getElementById("empty");
+let activeCat = "All";
+
+function applyFilters() {
+  const tokens = q.value.toLowerCase().split(/\s+/).filter(Boolean);
+  let shown = 0;
+  groups.querySelectorAll(".group").forEach(g => {
+    const p = PRODUCTS.find(x => x.id === g.dataset.id);
+    const catOk = activeCat === "All" || p.cat === activeCat;
+    let any = false;
+    g.querySelectorAll(".tile").forEach(t => {
+      const ok = catOk && tokens.every(tok => t.dataset.text.includes(tok));
+      t.hidden = !ok;
+      if (ok) { any = true; shown++; }
+    });
+    g.hidden = !any;
+  });
+  clearBtn.hidden = !q.value;
+  empty.hidden = shown > 0;
+  count.textContent = tokens.length && shown ? shown + (shown === 1 ? " item found" : " items found") : "";
+}
+
+filters.addEventListener("click", e => {
+  const b = e.target.closest(".chip");
+  if (!b) return;
+  filters.querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", x === b));
+  activeCat = b.dataset.cat;
+  applyFilters();
+});
+q.addEventListener("input", applyFilters);
+q.addEventListener("keydown", e => { if (e.key === "Escape") { q.value = ""; applyFilters(); } });
+clearBtn.addEventListener("click", () => { q.value = ""; applyFilters(); q.focus(); });
+document.getElementById("navSearch").addEventListener("click", () => {
+  document.getElementById("shop").scrollIntoView();
+  q.focus({ preventScroll: true });
+});
+
+/* Ordering */
+groups.addEventListener("change", e => {
+  const sel = e.target.closest(".size");
+  if (sel) sel.closest(".tile").querySelector(".status").textContent = "";
+});
+
+groups.addEventListener("click", e => {
+  if (!e.target.closest(".order")) return;
+  const tile = e.target.closest(".tile");
+  const p = PRODUCTS.find(x => x.id === tile.dataset.product);
+  const c = COLORS.find(x => x.name === tile.dataset.color);
+  const status = tile.querySelector(".status");
+  const size = tile.querySelector(".size").value;
+  if (!size) { status.textContent = "Pick a size first."; return; }
+  if (/X/i.test(CONFIG.whatsapp)) { status.textContent = "Add your WhatsApp number in the code to turn on ordering."; return; }
+  const v = priceFor(p, c);
+  const price = hasPrice(v) ? priceLabel(v) : "to be confirmed";
+  const msg = `Hello ${CONFIG.brand}, I would like to order: ${p.name}, color ${c.name}, size ${size}. Price: ${price}.`;
+  window.open(`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
+  status.textContent = "";
+});
+
+/* Footer */
+const phoneHref = "tel:" + CONFIG.phoneDisplay.replace(/\s+/g, "");
+const waHref = `https://wa.me/${CONFIG.whatsapp}`;
+const ttHref = `https://www.tiktok.com/@${CONFIG.tiktok}`;
+const ic = d => `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+document.getElementById("icons").innerHTML = `
+  <a href="${phoneHref}" aria-label="Call us">${ic('<path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/>')}</a>
+  <a href="${waHref}" aria-label="WhatsApp">${ic('<path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/>')}</a>
+  <a href="${ttHref}" target="_blank" rel="noopener" aria-label="TikTok">${ic('<path d="M14 4v10.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 4c.5 2.5 2.3 4 5 4"/>')}</a>`;
+document.getElementById("cols").innerHTML = `
+  <div><h4>Shop</h4><ul>
+    <li><a href="#g-joggers">Joggers</a></li><li><a href="#g-jorts">Jorts</a></li>
+    <li><a href="#g-jeanjorts">Jean jorts</a></li><li><a href="#g-plaintee">Plain tees</a></li><li><a href="#g-hugtee">Body hug tees</a></li></ul></div>
+  <div><h4>Help</h4><ul><li><a href="#how">How to order</a></li><li><a href="#collab">Collab</a></li><li><a href="#shop">Search</a></li></ul></div>
+  <div><h4>Contact</h4><ul>
+    ${[CONFIG.phoneDisplay, ...CONFIG.morePhones].map(n => `<li><a href="tel:${n.replace(/\s+/g, "")}">${n}</a></li>`).join("")}
+    <li><a href="${waHref}">WhatsApp</a></li>
+    <li><a href="${ttHref}" target="_blank" rel="noopener">@${CONFIG.tiktok}</a></li></ul></div>`;
+document.getElementById("collabWa").href = waHref + "?text=" + encodeURIComponent("Hello " + CONFIG.brand + ", I would like to know more about the " + CONFIG.brand + " × Giran collab.");
+const ctt = document.getElementById("collabTt");
+ctt.href = ttHref; ctt.target = "_blank"; ctt.rel = "noopener";
+document.getElementById("ctaWa").href = waHref;
+document.getElementById("year-line").textContent = "\u00A9 " + new Date().getFullYear() + " " + CONFIG.brand;
+
+/* Style picker */
+const THEMES = [
+  { id: "clean",  name: "Clean",      note: "White, Inter font, black buttons",         c: ["#FFFFFF", "#000000", "#B3262E"] },
+  { id: "noir",   name: "Noir",       note: "Dark and quiet with ivory text",           c: ["#0D0D0D", "#F3EEE3", "#B3262E"] },
+  { id: "gothic", name: "Gothic",     note: "Blackletter headings and red buttons",     c: ["#0F0F0F", "#F3EEE3", "#B3262E"] },
+  { id: "washi",  name: "Washi",      note: "Japanese paper, serif headings",           c: ["#F4EFE6", "#1B1B1B", "#B3262E"] },
+  { id: "earth",  name: "Earth",      note: "Warm sand and brown, serif headings",      c: ["#F3EBDD", "#2D2118", "#8A4B2A"] },
+  { id: "night",  name: "Night",      note: "Deep blue with a cyan accent",             c: ["#0A0F1F", "#EAF0FF", "#5CE1E6"] }
+];
+(function () {
+  const root = document.documentElement;
+  const list = document.getElementById("spList");
+  const panel = document.getElementById("spPanel");
+  const btn = document.getElementById("spBtn");
+  const valid = id => THEMES.some(t => t.id === id);
+  function apply(id) {
+    if (!valid(id)) id = "clean";
+    if (id === "clean") root.removeAttribute("data-theme"); else root.setAttribute("data-theme", id);
+    list.querySelectorAll(".sp-opt").forEach(b => b.setAttribute("aria-pressed", b.dataset.id === id));
+    document.querySelector('meta[name="theme-color"]').setAttribute("content", getComputedStyle(root).getPropertyValue("--bg").trim() || "#ffffff");
+    try { localStorage.setItem("kadiStyle", id); } catch (e) {}
+  }
+  list.innerHTML = THEMES.map(t => `
+    <button type="button" class="sp-opt" data-id="${t.id}" aria-pressed="false">
+      <span class="sp-sw" aria-hidden="true">${t.c.map(c => `<i style="background:${c}"></i>`).join("")}</span>
+      <span>${t.name}<small>${t.note}</small></span>
+    </button>`).join("");
+  list.addEventListener("click", e => {
+    const b = e.target.closest(".sp-opt");
+    if (b) apply(b.dataset.id);
+  });
+  function setOpen(open) {
+    panel.hidden = !open;
+    btn.setAttribute("aria-expanded", open);
+  }
+  btn.addEventListener("click", () => setOpen(panel.hidden));
+  document.addEventListener("keydown", e => { if (e.key === "Escape" && !panel.hidden) { setOpen(false); btn.focus(); } });
+  document.addEventListener("click", e => { if (!panel.hidden && !e.target.closest("#sp")) setOpen(false); });
+  let saved = null;
+  try { saved = localStorage.getItem("kadiStyle"); } catch (e) {}
+  apply(saved);
+})();
+
+/* Opening animation */
+(function () {
+  const intro = document.getElementById("intro");
+  const root = document.documentElement;
+  const reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let seen = false;
+  try { seen = sessionStorage.getItem("kadiIntro") === "1"; } catch (e) {}
+  if (reduce || seen) { intro.remove(); return; }
+  try { sessionStorage.setItem("kadiIntro", "1"); } catch (e) {}
+
+  const word = document.getElementById("introWord");
+  "Kadi".split("").forEach((ch, i) => {
+    const s = document.createElement("span");
+    s.textContent = ch;
+    s.setAttribute("aria-hidden", "true");
+    s.style.setProperty("--i", i);
+    word.appendChild(s);
+  });
+
+  root.classList.add("lock");
+  let done = false;
+  function finish() {
+    if (done) return;
+    done = true;
+    intro.classList.add("out");
+    root.classList.remove("lock");
+    setTimeout(() => intro.remove(), 1000);
+  }
+  const timer = setTimeout(finish, 3000);
+  intro.addEventListener("click", () => { clearTimeout(timer); finish(); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape") { clearTimeout(timer); finish(); } });
+  document.getElementById("introSkip").focus({ preventScroll: true });
+})();
+</script>
+</body>
+</html>
